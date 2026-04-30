@@ -1,0 +1,16 @@
+{
+  "name": "item-manager",
+  "version": "1.0.0",
+  "description": "Item Manager - Full Stack App",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "node backend/server.js",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend preview",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

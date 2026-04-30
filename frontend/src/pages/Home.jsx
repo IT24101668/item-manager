@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
 console.log('API URL:', import.meta.env.VITE_API_URL)
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001';
+const API_URL = import.meta.env.VITE_API_URL || 'https://item-manager-production-dc39.up.railway.app';
 
 function Home() {
   const [items, setItems] = useState([]);
